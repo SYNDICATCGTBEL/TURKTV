@@ -295,6 +295,8 @@ https://live.euromediacenter.com/gurmetv/index.m3u8
 https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/chunklist_w723319856.m3u8
 #EXTINF:-1 tvg-id="redox-125" tvg-name="GZT TV" tvg-logo="https://assets.gzt.com/gzt/wwwroot/images/2025/logo.svg" group-title="Belgesel",GZT TV
 https://mn-nl.mncdn.com/gzttv/gzttv/playlist.m3u8
+#EXTINF:-1 tvg-name="Haber Global YouTube" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiPIhPrEUTCd1w3tx0PJPG17JwgsnJ5tV82NoheQ4t3IBWMlsjksIs8CxbVYDPZKWeghazYsd10DAkrhP-gvEFT_hhMy1sn0cMJzbVXAhQG6XI9kejcvmo1n-sg7LPhLk_lOLbqHQBdn8BPOxhvugoxeiLHHFDGEukLrUKscOs4uYFjcY/s1600/5.jpg" group-title="Haber",Haber Global YouTube
+https://www.youtube.com/channel/UCtc-a9ZUIg0_5HpsPxEO7Qg/live
 #EXTINF:-1 tvg-id="redox-215" tvg-name="HABER RİZE TV" tvg-logo="https://www.haberrize.com.tr/uploads/logo-1732632177.png" group-title="Yerel",HABER RİZE TV
 https://cdn4.yayin.com.tr/haberrize/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="HABER61 TRABZON" group-title="YEREL KANALLAR",HABER61 TRABZON
@@ -437,6 +439,8 @@ https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=f38a38b4-ce55-4040-8676-
 https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
 #EXTINF:-1 tvg-name="KRAL POP TV" tvg-logo="https://i.ibb.co/6401NQw/kraltv.png" group-title="Musique",KRAL POP TV
 https://dygvideo.dygdigital.com/live/hls/kralpop?m3u8
+#EXTINF:-1 tvg-name="KRT TV YouTube" tvg-logo="https://i.imgur.com/9ZKqdQJ.png" group-title="Haber",KRT TV YouTube
+https://www.youtube.com/channel/UCVKWwHoLwUMMa80cu_1uapA/live
 #EXTINF:-1 tvg-id="KTK.kz@HD" tvg-name="KTK" tvg-logo="https://i.imgur.com/BurrNTo.png" group-title="General",KTK
 http://89.218.30.37/ktklive/live.hq/playlist.m3u8
 #EXTINF:-1 tvg-name="LİDER HABER" tvg-logo="https://i.ibb.co/0j6pWsPt/Liderhaber.png" group-title="Sans groupe",LİDER HABER
